@@ -12,7 +12,7 @@ import java.util.List;
  */
 public class failFast1Solution {
     static void main() {
-        List<String> list = new ArrayList<String>();
+        List<String> list = new ArrayList<>();
         list.add("a");
         list.add("b");
 
