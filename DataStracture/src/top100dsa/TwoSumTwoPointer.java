@@ -11,7 +11,7 @@ import java.util.Arrays;
 public class TwoSumTwoPointer {
     static void main() {
         int[] number = {2, 7, 11, 15};
-        int target = 91;
+        int target = 9;
         int[] result = twoSum(number, target);
         System.out.println("Result :" + Arrays.toString(result));
     }
