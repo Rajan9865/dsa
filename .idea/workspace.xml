@@ -4,7 +4,14 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="ff3856c1-c1ca-4aca-a6ef-fd33bd67f435" name="Changes" comment="firstNonRepeatingCharacterUsing Traditional methods" />
+    <list default="true" id="ff3856c1-c1ca-4aca-a6ef-fd33bd67f435" name="Changes" comment="firstNonRepeatingCharacterUsing Traditional methods">
+      <change beforePath="$PROJECT_DIR$/.idea/dataSources.local.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/dataSources.local.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/DataStracture/src/playground/failFast1Solution.java" beforeDir="false" afterPath="$PROJECT_DIR$/DataStracture/src/playground/failFast1Solution.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/DataStracture/src/playground/interviewBase/FrequencyCountAndMaintainTheAscendingOrder.java" beforeDir="false" afterPath="$PROJECT_DIR$/DataStracture/src/playground/interviewBase/FrequencyCountAndMaintainTheAscendingOrder.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/DataStracture/src/top100dsa/TwoSumTwoPointer.java" beforeDir="false" afterPath="$PROJECT_DIR$/DataStracture/src/top100dsa/TwoSumTwoPointer.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/Dsa/top100dsa/TwoSumTwoPointer.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/Dsa/top100dsa/TwoSumTwoPointer.class" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -103,61 +110,61 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.857210237553211E-12" />
-      <entry key="MS500" value="0.004505847325725515" />
-      <entry key="S2" value="0.2736665786039061" />
-      <entry key="S5" value="0.7898286437699399" />
-      <entry key="S10" value="1.3503233128620533" />
-      <entry key="S30" value="2.5695745762396958" />
-      <entry key="S60" value="3.744871212444381" />
-      <entry key="M2" value="5.297772315982707" />
-      <entry key="M5" value="10.710175015838164" />
-      <entry key="M10" value="19.875685631565197" />
-      <entry key="M15" value="26.52992759936002" />
-      <entry key="M30" value="40.83595119657435" />
-      <entry key="H1" value="68.34046157910896" />
-      <entry key="H2" value="118.33130988899836" />
-      <entry key="H4" value="184.64007969664297" />
-      <entry key="D1" value="436.7579550643521" />
-      <entry key="W1" value="1146.3228596900701" />
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0" />
+      <entry key="S2" value="1.0" />
+      <entry key="S5" value="1.0" />
+      <entry key="S10" value="1.0000000006957308" />
+      <entry key="S30" value="1.0014678433927329" />
+      <entry key="S60" value="1.0684597313904147" />
+      <entry key="M2" value="1.57577361215567" />
+      <entry key="M5" value="3.474824052008666" />
+      <entry key="M10" value="5.451932538974236" />
+      <entry key="M15" value="6.626245037231171" />
+      <entry key="M30" value="10.374336054562683" />
+      <entry key="H1" value="25.405181608180317" />
+      <entry key="H2" value="67.55838457632125" />
+      <entry key="H4" value="139.11591640379464" />
+      <entry key="D1" value="421.58486312871565" />
+      <entry key="W1" value="1146.6547563068439" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="1.0" />
-      <entry key="MS500" value="1.000048623098168" />
-      <entry key="S2" value="1.086100746728457" />
-      <entry key="S5" value="1.4660438485406342" />
-      <entry key="S10" value="2.0325607887932975" />
-      <entry key="S30" value="4.437817286553461" />
-      <entry key="S60" value="7.43777580227288" />
-      <entry key="M2" value="11.62709138131258" />
-      <entry key="M5" value="23.035262373779712" />
-      <entry key="M10" value="39.02945418162532" />
-      <entry key="M15" value="50.0390413169016" />
-      <entry key="M30" value="70.1814479672071" />
-      <entry key="H1" value="100.48476206438389" />
-      <entry key="H2" value="155.61015047820501" />
-      <entry key="H4" value="233.28688541551304" />
-      <entry key="D1" value="517.0966385333329" />
-      <entry key="W1" value="1217.6290397078087" />
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="4.453295174469953E-266" />
+      <entry key="S2" value="4.5937818817333614E-67" />
+      <entry key="S5" value="2.9165513922076373E-27" />
+      <entry key="S10" value="5.410657106804765E-14" />
+      <entry key="S30" value="4.3631722960639E-5" />
+      <entry key="S60" value="0.00939558794251926" />
+      <entry key="M2" value="0.15892281991988863" />
+      <entry key="M5" value="0.9740622365272266" />
+      <entry key="M10" value="1.9095403295716082" />
+      <entry key="M15" value="2.5879695868951202" />
+      <entry key="M30" value="7.290133300125086" />
+      <entry key="H1" value="28.235401132210153" />
+      <entry key="H2" value="81.16086094655572" />
+      <entry key="H4" value="168.76960527731515" />
+      <entry key="D1" value="493.2139389497695" />
+      <entry key="W1" value="1213.346972153149" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="1.380723807066735E-8" />
-      <entry key="MS500" value="0.026968263174108418" />
-      <entry key="S2" value="0.5719138088600676" />
-      <entry key="S5" value="1.616263500108323" />
-      <entry key="S10" value="2.8432037052111374" />
-      <entry key="S30" value="6.577929404876202" />
-      <entry key="S60" value="10.848767301947351" />
-      <entry key="M2" value="16.69204373204567" />
-      <entry key="M5" value="33.58902417727848" />
-      <entry key="M10" value="58.77929935408484" />
-      <entry key="M15" value="76.46207485095962" />
-      <entry key="M30" value="110.94098904319577" />
-      <entry key="H1" value="168.76752862604084" />
-      <entry key="H2" value="273.89499244805563" />
-      <entry key="H4" value="417.8917584346429" />
-      <entry key="D1" value="953.841724574055" />
-      <entry key="W1" value="2363.947947866731" />
+      <entry key="MS100" value="8.594994188412005E-7" />
+      <entry key="MS500" value="0.06121376859918291" />
+      <entry key="S2" value="0.49740744275071086" />
+      <entry key="S5" value="0.7562839986419809" />
+      <entry key="S10" value="0.8696459048610712" />
+      <entry key="S30" value="0.9560105959509008" />
+      <entry key="S60" value="1.0537771223227241" />
+      <entry key="M2" value="1.7143472474572363" />
+      <entry key="M5" value="4.424379515057251" />
+      <entry key="M10" value="7.341016992973046" />
+      <entry key="M15" value="9.197465324135528" />
+      <entry key="M30" value="17.650019324218132" />
+      <entry key="H1" value="53.62101473645884" />
+      <entry key="H2" value="148.693365669964" />
+      <entry key="H4" value="307.8592446019829" />
+      <entry key="D1" value="914.7863936431698" />
+      <entry key="W1" value="2359.997769932358" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -190,6 +197,7 @@
         <option name="worktreeMode" value="WORKSPACE" />
       </template>
     </option>
+    <option name="version" value="1" />
   </component>
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
@@ -581,13 +589,13 @@
     ]
   }
 }</component>
-  <component name="RunManager" selected="Application.FrequencyCountAndMaintainTheAscendingOrder">
-    <configuration name="CountUppercaseLowercaseUsingJava8" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="playground.interviewBase.CountUppercaseLowercaseUsingJava8" />
+  <component name="RunManager" selected="Application.TwoSumTwoPointer">
+    <configuration name="A" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="playground.A" />
       <module name="Dsa" />
       <extension name="coverage">
         <pattern>
-          <option name="PATTERN" value="playground.interviewBase.*" />
+          <option name="PATTERN" value="playground.*" />
           <option name="ENABLED" value="true" />
         </pattern>
       </extension>
@@ -595,8 +603,8 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="CountVowels" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="playground.interviewBase.CountVowels" />
+    <configuration name="CharacterFrequency" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="playground.interviewBase.CharacterFrequency" />
       <module name="Dsa" />
       <extension name="coverage">
         <pattern>
@@ -634,12 +642,12 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="countConsonantsUsingJava8" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="playground.interviewBase.countConsonantsUsingJava8" />
+    <configuration name="TwoSumTwoPointer" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="top100dsa.TwoSumTwoPointer" />
       <module name="Dsa" />
       <extension name="coverage">
         <pattern>
-          <option name="PATTERN" value="playground.interviewBase.*" />
+          <option name="PATTERN" value="top100dsa.*" />
           <option name="ENABLED" value="true" />
         </pattern>
       </extension>
@@ -649,19 +657,19 @@
     </configuration>
     <recent_temporary>
       <list>
+        <item itemvalue="Application.TwoSumTwoPointer" />
+        <item itemvalue="Application.CharacterFrequency" />
+        <item itemvalue="Application.A" />
         <item itemvalue="Application.FrequencyCountAndMaintainTheAscendingOrder" />
         <item itemvalue="Application.FirstNonRepeatingCharacterUsingJava8" />
-        <item itemvalue="Application.CountUppercaseLowercaseUsingJava8" />
-        <item itemvalue="Application.countConsonantsUsingJava8" />
-        <item itemvalue="Application.CountVowels" />
       </list>
     </recent_temporary>
   </component>
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
-        <option value="bundled-jdk-30f59d01ecdd-a203e0a19954-intellij.indexing.shared.core-IU-262.10968.63" />
-        <option value="bundled-js-predefined-d6986cc7102b-4abd2a77f808-JavaScript-IU-262.10968.63" />
+        <option value="bundled-jdk-30f59d01ecdd-a9fadf26ba24-intellij.indexing.shared.core-IU-262.12573.28" />
+        <option value="bundled-js-predefined-d6986cc7102b-4abd2a77f808-JavaScript-IU-262.12573.28" />
       </set>
     </attachedChunks>
   </component>
@@ -675,110 +683,6 @@
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
       <updated>1751545643062</updated>
-    </task>
-    <task id="LOCAL-00897" summary="RemoveLinkedListElementsUsingFastAndSlow">
-      <option name="closed" value="true" />
-      <created>1790145458321</created>
-      <option name="number" value="00897" />
-      <option name="presentableId" value="LOCAL-00897" />
-      <option name="project" value="LOCAL" />
-      <updated>1790145458322</updated>
-    </task>
-    <task id="LOCAL-00898" summary="RemoveLinkedListElementsUsingFastAndSlow">
-      <option name="closed" value="true" />
-      <created>1790145484214</created>
-      <option name="number" value="00898" />
-      <option name="presentableId" value="LOCAL-00898" />
-      <option name="project" value="LOCAL" />
-      <updated>1790145484214</updated>
-    </task>
-    <task id="LOCAL-00899" summary="RemoveLinkedListElementsUsingFastAndSlow">
-      <option name="closed" value="true" />
-      <created>1790145491861</created>
-      <option name="number" value="00899" />
-      <option name="presentableId" value="LOCAL-00899" />
-      <option name="project" value="LOCAL" />
-      <updated>1790145491861</updated>
-    </task>
-    <task id="LOCAL-00900" summary="setColor problem using brute force code">
-      <option name="closed" value="true" />
-      <created>1790148116590</created>
-      <option name="number" value="00900" />
-      <option name="presentableId" value="LOCAL-00900" />
-      <option name="project" value="LOCAL" />
-      <updated>1790148116591</updated>
-    </task>
-    <task id="LOCAL-00901" summary="setColor problem using java 8 approach">
-      <option name="closed" value="true" />
-      <created>1790148134571</created>
-      <option name="number" value="00901" />
-      <option name="presentableId" value="LOCAL-00901" />
-      <option name="project" value="LOCAL" />
-      <updated>1790148134572</updated>
-    </task>
-    <task id="LOCAL-00902" summary="setColor problem using java 8 approach">
-      <option name="closed" value="true" />
-      <created>1790165402779</created>
-      <option name="number" value="00902" />
-      <option name="presentableId" value="LOCAL-00902" />
-      <option name="project" value="LOCAL" />
-      <updated>1790165402779</updated>
-    </task>
-    <task id="LOCAL-00903" summary="setColor problem using java 8 approach">
-      <option name="closed" value="true" />
-      <created>1790165411097</created>
-      <option name="number" value="00903" />
-      <option name="presentableId" value="LOCAL-00903" />
-      <option name="project" value="LOCAL" />
-      <updated>1790165411097</updated>
-    </task>
-    <task id="LOCAL-00904" summary="RomanToInteger">
-      <option name="closed" value="true" />
-      <created>1790226994122</created>
-      <option name="number" value="00904" />
-      <option name="presentableId" value="LOCAL-00904" />
-      <option name="project" value="LOCAL" />
-      <updated>1790226994122</updated>
-    </task>
-    <task id="LOCAL-00905" summary="RomanToInteger">
-      <option name="closed" value="true" />
-      <created>1790227002577</created>
-      <option name="number" value="00905" />
-      <option name="presentableId" value="LOCAL-00905" />
-      <option name="project" value="LOCAL" />
-      <updated>1790227002577</updated>
-    </task>
-    <task id="LOCAL-00906" summary="RomanToInteger">
-      <option name="closed" value="true" />
-      <created>1790227014152</created>
-      <option name="number" value="00906" />
-      <option name="presentableId" value="LOCAL-00906" />
-      <option name="project" value="LOCAL" />
-      <updated>1790227014152</updated>
-    </task>
-    <task id="LOCAL-00907" summary="RomanToInteger">
-      <option name="closed" value="true" />
-      <created>1790227021126</created>
-      <option name="number" value="00907" />
-      <option name="presentableId" value="LOCAL-00907" />
-      <option name="project" value="LOCAL" />
-      <updated>1790227021126</updated>
-    </task>
-    <task id="LOCAL-00908" summary="RomanToInteger">
-      <option name="closed" value="true" />
-      <created>1790244461262</created>
-      <option name="number" value="00908" />
-      <option name="presentableId" value="LOCAL-00908" />
-      <option name="project" value="LOCAL" />
-      <updated>1790244461263</updated>
-    </task>
-    <task id="LOCAL-00909" summary="RomanToInteger">
-      <option name="closed" value="true" />
-      <created>1790244474183</created>
-      <option name="number" value="00909" />
-      <option name="presentableId" value="LOCAL-00909" />
-      <option name="project" value="LOCAL" />
-      <updated>1790244474183</updated>
     </task>
     <task id="LOCAL-00910" summary="RomanToInteger">
       <option name="closed" value="true" />
@@ -1068,7 +972,111 @@
       <option name="project" value="LOCAL" />
       <updated>1791873183320</updated>
     </task>
-    <option name="localTasksCounter" value="946" />
+    <task id="LOCAL-00946" summary="firstNonRepeatingCharacterUsing Traditional methods">
+      <option name="closed" value="true" />
+      <created>1792149879544</created>
+      <option name="number" value="00946" />
+      <option name="presentableId" value="LOCAL-00946" />
+      <option name="project" value="LOCAL" />
+      <updated>1792149879545</updated>
+    </task>
+    <task id="LOCAL-00947" summary="firstNonRepeatingCharacterUsing Traditional methods">
+      <option name="closed" value="true" />
+      <created>1792149887634</created>
+      <option name="number" value="00947" />
+      <option name="presentableId" value="LOCAL-00947" />
+      <option name="project" value="LOCAL" />
+      <updated>1792149887634</updated>
+    </task>
+    <task id="LOCAL-00948" summary="firstNonRepeatingCharacterUsing Traditional methods">
+      <option name="closed" value="true" />
+      <created>1792149894905</created>
+      <option name="number" value="00948" />
+      <option name="presentableId" value="LOCAL-00948" />
+      <option name="project" value="LOCAL" />
+      <updated>1792149894905</updated>
+    </task>
+    <task id="LOCAL-00949" summary="firstNonRepeatingCharacterUsing Traditional methods">
+      <option name="closed" value="true" />
+      <created>1792149900656</created>
+      <option name="number" value="00949" />
+      <option name="presentableId" value="LOCAL-00949" />
+      <option name="project" value="LOCAL" />
+      <updated>1792149900656</updated>
+    </task>
+    <task id="LOCAL-00950" summary="firstNonRepeatingCharacterUsing Traditional methods">
+      <option name="closed" value="true" />
+      <created>1792149908954</created>
+      <option name="number" value="00950" />
+      <option name="presentableId" value="LOCAL-00950" />
+      <option name="project" value="LOCAL" />
+      <updated>1792149908954</updated>
+    </task>
+    <task id="LOCAL-00951" summary="firstNonRepeatingCharacterUsing Traditional methods">
+      <option name="closed" value="true" />
+      <created>1792385259622</created>
+      <option name="number" value="00951" />
+      <option name="presentableId" value="LOCAL-00951" />
+      <option name="project" value="LOCAL" />
+      <updated>1792385259622</updated>
+    </task>
+    <task id="LOCAL-00952" summary="firstNonRepeatingCharacterUsing Traditional methods">
+      <option name="closed" value="true" />
+      <created>1792385266587</created>
+      <option name="number" value="00952" />
+      <option name="presentableId" value="LOCAL-00952" />
+      <option name="project" value="LOCAL" />
+      <updated>1792385266587</updated>
+    </task>
+    <task id="LOCAL-00953" summary="firstNonRepeatingCharacterUsing Traditional methods">
+      <option name="closed" value="true" />
+      <created>1792385274819</created>
+      <option name="number" value="00953" />
+      <option name="presentableId" value="LOCAL-00953" />
+      <option name="project" value="LOCAL" />
+      <updated>1792385274819</updated>
+    </task>
+    <task id="LOCAL-00954" summary="firstNonRepeatingCharacterUsing Traditional methods">
+      <option name="closed" value="true" />
+      <created>1792385281602</created>
+      <option name="number" value="00954" />
+      <option name="presentableId" value="LOCAL-00954" />
+      <option name="project" value="LOCAL" />
+      <updated>1792385281602</updated>
+    </task>
+    <task id="LOCAL-00955" summary="firstNonRepeatingCharacterUsing Traditional methods">
+      <option name="closed" value="true" />
+      <created>1792466020566</created>
+      <option name="number" value="00955" />
+      <option name="presentableId" value="LOCAL-00955" />
+      <option name="project" value="LOCAL" />
+      <updated>1792466020566</updated>
+    </task>
+    <task id="LOCAL-00956" summary="firstNonRepeatingCharacterUsing Traditional methods">
+      <option name="closed" value="true" />
+      <created>1792561820555</created>
+      <option name="number" value="00956" />
+      <option name="presentableId" value="LOCAL-00956" />
+      <option name="project" value="LOCAL" />
+      <updated>1792561820555</updated>
+    </task>
+    <task id="LOCAL-00957" summary="firstNonRepeatingCharacterUsing Traditional methods">
+      <option name="closed" value="true" />
+      <created>1792561827106</created>
+      <option name="number" value="00957" />
+      <option name="presentableId" value="LOCAL-00957" />
+      <option name="project" value="LOCAL" />
+      <updated>1792561827106</updated>
+    </task>
+    <task id="LOCAL-00958" summary="firstNonRepeatingCharacterUsing Traditional methods">
+      <option name="closed" value="true" />
+      <created>1792561839532</created>
+      <option name="number" value="00958" />
+      <option name="presentableId" value="LOCAL-00958" />
+      <option name="project" value="LOCAL" />
+      <updated>1792561839532</updated>
+    </task>
+    <option name="localTasksCounter" value="959" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
