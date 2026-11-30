@@ -3,8 +3,6 @@ package playground.interviewBase;
 import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
-import java.util.stream.Collector;
-import java.util.stream.Collectors;
 
 /**
  * @author lenovo
@@ -23,7 +21,8 @@ public class FrequencyCountAndMaintainTheAscendingOrder {
     }
 
     private static List<Map.Entry<Character, Integer>> sortByCharacter1(Map<Character, Integer> result) {
-        return result.entrySet().stream().sorted(Map.Entry.comparingByValue(Collector))
+//        return result.entrySet().stream().sorted(Map.Entry.comparingByValue(Collector))
+        return null;
     }
 
     private static void sortByCharacter(Map<Character, Integer> result) {
