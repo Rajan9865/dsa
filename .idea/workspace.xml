@@ -5,12 +5,7 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="ff3856c1-c1ca-4aca-a6ef-fd33bd67f435" name="Changes" comment="firstNonRepeatingCharacterUsing Traditional methods">
-      <change beforePath="$PROJECT_DIR$/.idea/dataSources.local.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/dataSources.local.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/DataStracture/src/playground/failFast1Solution.java" beforeDir="false" afterPath="$PROJECT_DIR$/DataStracture/src/playground/failFast1Solution.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/DataStracture/src/playground/interviewBase/FrequencyCountAndMaintainTheAscendingOrder.java" beforeDir="false" afterPath="$PROJECT_DIR$/DataStracture/src/playground/interviewBase/FrequencyCountAndMaintainTheAscendingOrder.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/DataStracture/src/top100dsa/TwoSumTwoPointer.java" beforeDir="false" afterPath="$PROJECT_DIR$/DataStracture/src/top100dsa/TwoSumTwoPointer.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/Dsa/top100dsa/TwoSumTwoPointer.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/Dsa/top100dsa/TwoSumTwoPointer.class" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -684,54 +679,6 @@
       <option name="presentableId" value="Default" />
       <updated>1751545643062</updated>
     </task>
-    <task id="LOCAL-00910" summary="RomanToInteger">
-      <option name="closed" value="true" />
-      <created>1790244481696</created>
-      <option name="number" value="00910" />
-      <option name="presentableId" value="LOCAL-00910" />
-      <option name="project" value="LOCAL" />
-      <updated>1790244481696</updated>
-    </task>
-    <task id="LOCAL-00911" summary="FirstNonRepatingCharacter">
-      <option name="closed" value="true" />
-      <created>1790257884165</created>
-      <option name="number" value="00911" />
-      <option name="presentableId" value="LOCAL-00911" />
-      <option name="project" value="LOCAL" />
-      <updated>1790257884166</updated>
-    </task>
-    <task id="LOCAL-00912" summary="FirstNonRepatingCharacter">
-      <option name="closed" value="true" />
-      <created>1790257892279</created>
-      <option name="number" value="00912" />
-      <option name="presentableId" value="LOCAL-00912" />
-      <option name="project" value="LOCAL" />
-      <updated>1790257892279</updated>
-    </task>
-    <task id="LOCAL-00913" summary="FirstRepeatingCharacter">
-      <option name="closed" value="true" />
-      <created>1790257907447</created>
-      <option name="number" value="00913" />
-      <option name="presentableId" value="LOCAL-00913" />
-      <option name="project" value="LOCAL" />
-      <updated>1790257907447</updated>
-    </task>
-    <task id="LOCAL-00914" summary="workspace.xml">
-      <option name="closed" value="true" />
-      <created>1790313522503</created>
-      <option name="number" value="00914" />
-      <option name="presentableId" value="LOCAL-00914" />
-      <option name="project" value="LOCAL" />
-      <updated>1790313522503</updated>
-    </task>
-    <task id="LOCAL-00915" summary="frequency count problem">
-      <option name="closed" value="true" />
-      <created>1790316023836</created>
-      <option name="number" value="00915" />
-      <option name="presentableId" value="LOCAL-00915" />
-      <option name="project" value="LOCAL" />
-      <updated>1790316023837</updated>
-    </task>
     <task id="LOCAL-00916" summary="workspace.xml">
       <option name="closed" value="true" />
       <created>1790316037621</created>
@@ -1076,7 +1023,55 @@
       <option name="project" value="LOCAL" />
       <updated>1792561839532</updated>
     </task>
-    <option name="localTasksCounter" value="959" />
+    <task id="LOCAL-00959" summary="firstNonRepeatingCharacterUsing Traditional methods">
+      <option name="closed" value="true" />
+      <created>1796016828611</created>
+      <option name="number" value="00959" />
+      <option name="presentableId" value="LOCAL-00959" />
+      <option name="project" value="LOCAL" />
+      <updated>1796016828612</updated>
+    </task>
+    <task id="LOCAL-00960" summary="firstNonRepeatingCharacterUsing Traditional methods">
+      <option name="closed" value="true" />
+      <created>1796016839280</created>
+      <option name="number" value="00960" />
+      <option name="presentableId" value="LOCAL-00960" />
+      <option name="project" value="LOCAL" />
+      <updated>1796016839280</updated>
+    </task>
+    <task id="LOCAL-00961" summary="firstNonRepeatingCharacterUsing Traditional methods">
+      <option name="closed" value="true" />
+      <created>1796016848471</created>
+      <option name="number" value="00961" />
+      <option name="presentableId" value="LOCAL-00961" />
+      <option name="project" value="LOCAL" />
+      <updated>1796016848471</updated>
+    </task>
+    <task id="LOCAL-00962" summary="firstNonRepeatingCharacterUsing Traditional methods">
+      <option name="closed" value="true" />
+      <created>1796016855973</created>
+      <option name="number" value="00962" />
+      <option name="presentableId" value="LOCAL-00962" />
+      <option name="project" value="LOCAL" />
+      <updated>1796016855973</updated>
+    </task>
+    <task id="LOCAL-00963" summary="firstNonRepeatingCharacterUsing Traditional methods">
+      <option name="closed" value="true" />
+      <created>1796016866277</created>
+      <option name="number" value="00963" />
+      <option name="presentableId" value="LOCAL-00963" />
+      <option name="project" value="LOCAL" />
+      <updated>1796016866277</updated>
+    </task>
+    <task id="LOCAL-00964" summary="firstNonRepeatingCharacterUsing Traditional methods">
+      <option name="closed" value="true" />
+      <created>1796016888884</created>
+      <option name="number" value="00964" />
+      <option name="presentableId" value="LOCAL-00964" />
+      <option name="project" value="LOCAL" />
+      <updated>1796016888884</updated>
+    </task>
+    <option name="localTasksCounter" value="965" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
