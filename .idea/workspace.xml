@@ -679,54 +679,6 @@
       <option name="presentableId" value="Default" />
       <updated>1751545643062</updated>
     </task>
-    <task id="LOCAL-00916" summary="workspace.xml">
-      <option name="closed" value="true" />
-      <created>1790316037621</created>
-      <option name="number" value="00916" />
-      <option name="presentableId" value="LOCAL-00916" />
-      <option name="project" value="LOCAL" />
-      <updated>1790316037621</updated>
-    </task>
-    <task id="LOCAL-00917" summary="find DuplicateCharacters using java 8 approach">
-      <option name="closed" value="true" />
-      <created>1790317100966</created>
-      <option name="number" value="00917" />
-      <option name="presentableId" value="LOCAL-00917" />
-      <option name="project" value="LOCAL" />
-      <updated>1790317100966</updated>
-    </task>
-    <task id="LOCAL-00918" summary="find DuplicateCharacters using java traditional approach">
-      <option name="closed" value="true" />
-      <created>1790320115285</created>
-      <option name="number" value="00918" />
-      <option name="presentableId" value="LOCAL-00918" />
-      <option name="project" value="LOCAL" />
-      <updated>1790320115285</updated>
-    </task>
-    <task id="LOCAL-00919" summary="RemoveDuplicateCharacters using java 8 methods">
-      <option name="closed" value="true" />
-      <created>1790320510945</created>
-      <option name="number" value="00919" />
-      <option name="presentableId" value="LOCAL-00919" />
-      <option name="project" value="LOCAL" />
-      <updated>1790320510945</updated>
-    </task>
-    <task id="LOCAL-00920" summary="using linkedhashset">
-      <option name="closed" value="true" />
-      <created>1790320797138</created>
-      <option name="number" value="00920" />
-      <option name="presentableId" value="LOCAL-00920" />
-      <option name="project" value="LOCAL" />
-      <updated>1790320797138</updated>
-    </task>
-    <task id="LOCAL-00921" summary="MostFrequentCharacter">
-      <option name="closed" value="true" />
-      <created>1790322713124</created>
-      <option name="number" value="00921" />
-      <option name="presentableId" value="LOCAL-00921" />
-      <option name="project" value="LOCAL" />
-      <updated>1790322713124</updated>
-    </task>
     <task id="LOCAL-00922" summary="LeastFrequentCharacterUsingJava8">
       <option name="closed" value="true" />
       <created>1790323069763</created>
@@ -1071,7 +1023,55 @@
       <option name="project" value="LOCAL" />
       <updated>1796016888884</updated>
     </task>
-    <option name="localTasksCounter" value="965" />
+    <task id="LOCAL-00965" summary="firstNonRepeatingCharacterUsing Traditional methods">
+      <option name="closed" value="true" />
+      <created>1796195758511</created>
+      <option name="number" value="00965" />
+      <option name="presentableId" value="LOCAL-00965" />
+      <option name="project" value="LOCAL" />
+      <updated>1796195758511</updated>
+    </task>
+    <task id="LOCAL-00966" summary="firstNonRepeatingCharacterUsing Traditional methods">
+      <option name="closed" value="true" />
+      <created>1796212046273</created>
+      <option name="number" value="00966" />
+      <option name="presentableId" value="LOCAL-00966" />
+      <option name="project" value="LOCAL" />
+      <updated>1796212046273</updated>
+    </task>
+    <task id="LOCAL-00967" summary="firstNonRepeatingCharacterUsing Traditional methods">
+      <option name="closed" value="true" />
+      <created>1796212053607</created>
+      <option name="number" value="00967" />
+      <option name="presentableId" value="LOCAL-00967" />
+      <option name="project" value="LOCAL" />
+      <updated>1796212053607</updated>
+    </task>
+    <task id="LOCAL-00968" summary="firstNonRepeatingCharacterUsing Traditional methods">
+      <option name="closed" value="true" />
+      <created>1796212061583</created>
+      <option name="number" value="00968" />
+      <option name="presentableId" value="LOCAL-00968" />
+      <option name="project" value="LOCAL" />
+      <updated>1796212061583</updated>
+    </task>
+    <task id="LOCAL-00969" summary="firstNonRepeatingCharacterUsing Traditional methods">
+      <option name="closed" value="true" />
+      <created>1796278286377</created>
+      <option name="number" value="00969" />
+      <option name="presentableId" value="LOCAL-00969" />
+      <option name="project" value="LOCAL" />
+      <updated>1796278286377</updated>
+    </task>
+    <task id="LOCAL-00970" summary="firstNonRepeatingCharacterUsing Traditional methods">
+      <option name="closed" value="true" />
+      <created>1796278291551</created>
+      <option name="number" value="00970" />
+      <option name="presentableId" value="LOCAL-00970" />
+      <option name="project" value="LOCAL" />
+      <updated>1796278291551</updated>
+    </task>
+    <option name="localTasksCounter" value="971" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
