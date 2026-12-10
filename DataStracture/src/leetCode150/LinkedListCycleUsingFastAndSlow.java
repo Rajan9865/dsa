@@ -1,6 +1,6 @@
 package leetCode150;
 
-import top100dsa.Node;
+import top100.dsa.Node;
 
 /**
  * @author lenovo
