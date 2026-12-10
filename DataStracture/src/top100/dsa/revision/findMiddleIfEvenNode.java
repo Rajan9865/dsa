@@ -1,6 +1,6 @@
-package top100dsa.revision;
+package top100.dsa.revision;
 
-import top100dsa.Node;
+import top100.dsa.Node;
 
 /**
  * @author lenovo
