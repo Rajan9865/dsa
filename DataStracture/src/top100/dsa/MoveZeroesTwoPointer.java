@@ -1,4 +1,4 @@
-package top100dsa;
+package top100.dsa;
 
 /**
  * @author lenovo
@@ -8,6 +8,6 @@ package top100dsa;
  */
 public class MoveZeroesTwoPointer {
     static void main() {
-        
+
     }
 }
