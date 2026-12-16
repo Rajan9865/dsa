@@ -1,5 +1,6 @@
 package gfg.array;
 
+import java.util.Arrays;
 import java.util.HashMap;
 import java.util.Map;
 
@@ -12,11 +13,44 @@ import java.util.Map;
 public class CountPairs {
     static void main() {
 //        int[] arr = {-1, 1, 5, 5, 7};
-        int[] arr = {1, 1, 2, 2, 3, 3};
-        int target = 4;
+//        int[] arr = {1, 1, 2, 2, 3, 3};
+        int[] arr = {7, 2, 5, 3};
+        int target = 8;
 //        int result = countPairs(arr, target);
-        int result = countPairsUsinghashmap(arr, target);
+//        int result = countPairsUsinghashmap(arr, target);
+//        int result = countPairsNearToTarget(arr, target);
+        int result = countPairsNearToTargetUsingTwoPointer(arr, target);
         System.out.println("The result is: " + result);
+    }
+
+    private static int countPairsNearToTargetUsingTwoPointer(int[] arr, int target) {
+        Arrays.sort(arr);
+        int left = 0;
+        int right = arr.length - 1;
+        int count = 0;
+        while (left < right) {
+            int sum = arr[left] + arr[right];
+            if (sum < target) {
+                count += right - left;
+                left++;
+            } else {
+                right--;
+            }
+        }
+        return count;
+    }
+
+    private static int countPairsNearToTarget(int[] arr, int target) {
+        int count = 0;
+        for (int i = 0; i < arr.length; i++) {
+            for (int j = i + 1; j < arr.length; j++) {
+                int sum = arr[i] + arr[j];
+                if (sum < target) {
+                    count++;
+                }
+            }
+        }
+        return count;
     }
 
     private static int countPairsUsinghashmap(int[] arr, int target) {
