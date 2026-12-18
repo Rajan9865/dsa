@@ -1,4 +1,4 @@
-package top100dsa.revision;
+package top100.dsa.revision;
 
 import java.util.Arrays;
 import java.util.stream.IntStream;
