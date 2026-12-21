@@ -14,13 +14,44 @@ public class CountPairs {
     static void main() {
 //        int[] arr = {-1, 1, 5, 5, 7};
 //        int[] arr = {1, 1, 2, 2, 3, 3};
-        int[] arr = {7, 2, 5, 3};
+//        int[] arr = {7, 2, 5, 3};
+        int[] arr = {2, 3, 5, 7};
         int target = 8;
 //        int result = countPairs(arr, target);
 //        int result = countPairsUsinghashmap(arr, target);
 //        int result = countPairsNearToTarget(arr, target);
-        int result = countPairsNearToTargetUsingTwoPointer(arr, target);
+//        int result = countPairsNearToTargetUsingTwoPointer(arr, target);
+//        int result = countPairsLessThanTarget(arr, target);
+        int result = countPairsLessThanTargetUsingTwoPointer(arr, target);
         System.out.println("The result is: " + result);
+    }
+
+    private static int countPairsLessThanTargetUsingTwoPointer(int[] arr, int target) {
+        int left = 0;
+        int right = arr.length - 1;
+        int count = 0;
+        while (left < right) {
+            int sum = arr[left] + arr[right];
+            if (sum < target) {
+                count += right - left;
+                left++;
+            } else {
+                right--;
+            }
+        }
+        return count;
+    }
+
+    private static int countPairsLessThanTarget(int[] arr, int target) {
+        int count = 0;
+        for (int i = 0; i < arr.length; i++) {
+            for (int j = i + 1; j < arr.length; j++) {
+                if (arr[i] + arr[j] < target) {
+                    count++;
+                }
+            }
+        }
+        return count;
     }
 
     private static int countPairsNearToTargetUsingTwoPointer(int[] arr, int target) {
