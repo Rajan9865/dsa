@@ -25,8 +25,34 @@ public class FindUnion {
         int j = 0;
         while (i < a.length && j < b.length) {
             int value;
-            d
+            if (a[i] < b[j]) {
+                value = a[i];
+                i++;
+            } else if (a[i] > b[j]) {
+                value = b[j];
+                j++;
+            } else {
+                value = a[i];
+                i++;
+                j++;
+            }
+            if (result.isEmpty() || result.get(result.size() - 1) != value) {
+                result.add(value);
+            }
         }
+        while (i < a.length) {
+            if (result.isEmpty() || result.get(result.size() - 1) != a[i]) {
+                result.add(a[i]);
+            }
+            i++;
+        }
+        while (j < b.length) {
+            if (result.isEmpty() || result.get(result.size() - 1) != b[j]) {
+                result.add(b[j]);
+            }
+            j++;
+        }
+        return result;
     }
 
     private static ArrayList<Integer> findUnion(int[] a, int[] b) {
